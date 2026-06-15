@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# 社内データ（元Excel）
+AIエージェントリスト/
+
+# エディタ
+.vscode/
+*.swp
